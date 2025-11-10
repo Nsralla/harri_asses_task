@@ -24,7 +24,7 @@ An AI-powered employee attrition prediction system built with Streamlit, LangCha
 
 2. **Install required dependencies**:
    ```bash
-   pip install streamlit langchain-openai langchain-core langgraph python-dotenv joblib
+   pip install streamlit langchain-openai langchain-core langgraph python-dotenv joblib scikit-learn
    ```
 
 
